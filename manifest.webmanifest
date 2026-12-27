@@ -1,0 +1,40 @@
+{
+  "name": "Ritika File Hosting Web",
+  "short_name": "Ritika Files",
+  "description": "Free, Fast And Permanent File Hosting. Upload Images, Video, Audio And Documents And Get A Permanent Direct Link In Seconds. Files Up To 100 MB, No Account Needed, Encrypted Before They Are Stored.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "en",
+  "categories": ["utilities", "productivity"],
+  "background_color": "#160a12",
+  "theme_color": "#160a12",
+  "icons": [
+    {
+      "src": "https://graph.org/file/99771205124531a4ff480-792a4b1bb1811c5129.jpg",
+      "sizes": "256x256",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://graph.org/file/99771205124531a4ff480-792a4b1bb1811c5129.jpg",
+      "sizes": "500x500",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Upload With Ritika File Hosting",
+      "short_name": "Upload",
+      "url": "/"
+    },
+    {
+      "name": "API Documentation",
+      "short_name": "API Docs",
+      "url": "/docs"
+    }
+  ]
+}
